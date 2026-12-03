@@ -1,0 +1,1 @@
+Keep changes small, add tests, use synthetic documents only, never commit secrets or real personal documents, and do not claim accuracy without measured results.\n
