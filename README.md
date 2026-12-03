@@ -1,5 +1,13 @@
 # ClearStep AI
 
+<p align="center">
+  <img src="assets/clearstep-hero.svg" alt="ClearStep AI — from confusing paperwork to clear next steps" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/clearstep-thumbnail.svg" alt="ClearStep AI project thumbnail" width="420">
+</p>
+
 **Turn confusing documents into clear, evidence-backed next steps.**
 
 ClearStep transforms pasted text and text files into a calm, plain-language explanation, an ordered action checklist, extracted dates and amounts, and explicit uncertainty flags. Every proposed action is paired with an exact quotation from the source whenever possible.
