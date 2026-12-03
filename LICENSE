@@ -1,15 +1,197 @@
-MIT License
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
 
-Copyright (c) 2026 ClearStep AI contributors
+Copyright © 2007 Free Software Foundation, Inc. <https://fsf.org/>
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Preamble
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+The GNU General Public License is a free, copyleft license for software and other kinds of works.
+
+The licenses for most software and other practical works are designed to take away your freedom to share and change the works. By contrast, the GNU General Public License is intended to guarantee your freedom to share and change all versions of a program--to make sure it remains free software for all its users. We, the Free Software Foundation, use the GNU General Public License for most of our software; it applies also to any other work released this way by its authors. You can apply it to your programs, too.
+
+When we speak of free software, we are referring to freedom, not price. Our General Public Licenses are designed to make sure that you have the freedom to share and change it, to make sure you receive source code or can get it if you want it, that you can change the software or use pieces of it in new free programs, and that you know you can do these things.
+
+To protect your rights, we need to prevent others from denying you these rights or asking you to surrender the rights. Therefore, you have certain responsibilities if you distribute copies of the software, or if you modify it: responsibilities to respect the freedom of others.
+
+For example, if you distribute copies of such a program, whether gratis or for a fee, you must pass on to the recipients the same freedoms that you received. You must make sure that they, too, receive or can get the source code. And you must show them these terms so they know their rights.
+
+Developers that use the GNU GPL protect your rights with two steps: (1) assert copyright on the software, and (2) offer this License giving you legal permission to copy, distribute and/or modify it.
+
+For the developers' and authors' protection, the GPL clearly explains that there is no warranty for this free software. For users' and authors' sake, the GPL requires that modified versions be marked as changed, so that their problems will not be attributed erroneously to authors of previous versions.
+
+Some devices are designed to deny users access to install or run modified versions of the software inside them, although the manufacturer can do so. This is fundamentally incompatible with the aim of protecting users' freedom to change the software. The systematic pattern of such abuse occurs in the area of products for individuals to use. This version of the GPL is designed to prohibit that practice.
+
+Finally, every program is threatened constantly by software patents. States should not allow patents to restrict development and use of software. To prevent this, the GPL assures that patents cannot be used to render the program non-free.
+
+The precise terms and conditions for copying, distribution and modification follow.
+
+TERMS AND CONDITIONS
+
+0. Definitions.
+
+“This License” refers to version 3 of the GNU General Public License.
+
+“Copyright” also means copyright-like laws that apply to other kinds of works, such as semiconductor masks.
+
+“The Program” refers to any copyrightable work licensed under this License. Each licensee is addressed as “you”. “Licensees” and “recipients” may be individuals or organizations.
+
+To “modify” a work means to copy from or adapt all or part of it in a fashion requiring copyright permission, other than making an exact copy. The resulting version is called a “modified version”.
+
+A “covered work” means either the unmodified Program or a work based on it.
+
+To “propagate” a work means to do anything with it that, without permission, would make you directly or secondarily liable for infringement under applicable copyright law, except executing it on a computer or modifying a private copy. Propagation includes copying, distribution with or without modification, making available to the public, and other activities.
+
+To “convey” a work means any kind of propagation that enables other parties to make or receive copies. Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying.
+
+An interactive user interface displays “Appropriate Legal Notices” if it conveniently and prominently displays an appropriate copyright notice, tells users there is no warranty, explains that licensees may convey the work under this License, and explains how to view a copy of this License.
+
+1. Source Code.
+
+The “source code” for a work means the preferred form of the work for making modifications to it. “Object code” means any non-source form of a work.
+
+A “Standard Interface” means an official standard defined by a recognized standards body, or a widely used interface for a programming language.
+
+The “System Libraries” of an executable work include components that are included in the normal packaging of a Major Component but are not part of that Major Component, and that serve only to enable use of the work with that Major Component or implement a Standard Interface.
+
+The “Corresponding Source” for a work in object code form means all source code needed to generate, install, run, and modify the object code, including scripts controlling those activities, but excluding System Libraries and general-purpose tools used unmodified. The Corresponding Source need not include material users can regenerate automatically from other parts of the source. For a work in source code form, the Corresponding Source is that same work.
+
+2. Basic Permissions.
+
+All rights granted under this License are granted for the term of copyright and are irrevocable provided the stated conditions are met. This License affirms permission to run the unmodified Program. Output from a covered work is covered only if its content constitutes a covered work. This License acknowledges fair use and equivalent rights.
+
+You may make, run and propagate covered works that you do not convey, without conditions so long as your license remains in force. You may convey covered works to others for the sole purpose of having them make modifications exclusively for you or provide facilities for running them, provided you comply with this License for material you do not control. Those acting on your behalf must do so exclusively under your direction and control.
+
+Conveying in other circumstances is permitted solely under the conditions stated below. Sublicensing is not allowed; section 10 makes it unnecessary.
+
+3. Protecting Users' Legal Rights From Anti-Circumvention Law.
+
+No covered work shall be deemed part of an effective technological measure under laws implementing article 11 of the WIPO copyright treaty adopted on 20 December 1996, or similar laws.
+
+When you convey a covered work, you waive any legal power to forbid circumvention of technological measures to the extent that circumvention is effected by exercising rights under this License, and disclaim any intention to limit operation or modification as a means of enforcing such rights.
+
+4. Conveying Verbatim Copies.
+
+You may convey verbatim copies of the Program's source code as you receive it, in any medium, provided that you conspicuously publish an appropriate copyright notice; keep intact notices stating that this License and any non-permissive terms added under section 7 apply; keep intact notices of the absence of warranty; and give all recipients a copy of this License.
+
+You may charge any price or no price for each copy, and may offer support or warranty protection for a fee.
+
+5. Conveying Modified Source Versions.
+
+You may convey a work based on the Program, or modifications to produce it, in source code form under section 4, provided that:
+
+(a) The work carries prominent notices stating that you modified it and giving a relevant date.
+
+(b) The work carries prominent notices stating that it is released under this License and any terms added under section 7.
+
+(c) You license the entire work as a whole under this License to anyone who comes into possession of a copy. This License applies to the whole work and all its parts, regardless of packaging, subject to valid separate permissions.
+
+(d) If the work has interactive user interfaces, each displays Appropriate Legal Notices; however, if the original interfaces do not display such notices, modified versions need not add them.
+
+A compilation of a covered work with separate and independent works, not combined to form a larger program, is an “aggregate”. Inclusion in an aggregate does not cause this License to apply to the other parts.
+
+6. Conveying Non-Source Forms.
+
+You may convey a covered work in object code form under sections 4 and 5, provided that you also convey the machine-readable Corresponding Source under this License, in one of these ways:
+
+(a) Convey the object code in a physical product accompanied by the Corresponding Source on a durable medium customarily used for software interchange.
+
+(b) Convey the object code with a written offer, valid for at least three years and for as long as you offer support or spare parts, to provide the Corresponding Source at no more than reasonable physical distribution cost or access to copy it from a network server at no charge.
+
+(c) Convey individual copies with a copy of the written offer, only occasionally and noncommercially, and only if you received the object code with such an offer.
+
+(d) Convey the object code by offering access from a designated place and offer equivalent access to the Corresponding Source in the same way through the same place at no further charge.
+
+(e) Convey the object code using peer-to-peer transmission, provided you inform other peers where the object code and Corresponding Source are offered to the public at no charge.
+
+A separable portion excluded as a System Library need not be included in the Corresponding Source.
+
+A “User Product” is a consumer product or anything designed or sold for incorporation into a dwelling. “Installation Information” means methods, procedures, authorization keys, or other information required to install and execute modified versions in a User Product.
+
+If you convey object code in or with a User Product as part of a transaction transferring possession or use, the Corresponding Source must be accompanied by Installation Information, unless neither you nor any third party retains the ability to install modified object code. Installation Information need not include continued support or updates. Access may be denied when modification materially adversely affects network operation or violates network rules.
+
+Corresponding Source and Installation Information must be in a publicly documented format with a public implementation, and require no special password or key to unpack, read or copy.
+
+7. Additional Terms.
+
+“Additional permissions” supplement this License by making exceptions from one or more conditions. Permissions applicable to the entire Program are treated as included in this License to the extent valid under law. Permissions applying only to part may be used separately, while the whole Program remains governed by this License.
+
+When conveying a copy, you may remove additional permissions from that copy. You may add permissions to material for which you have or can give appropriate copyright permission.
+
+For material you add, you may supplement this License with terms disclaiming warranty or limiting liability differently, requiring preservation of reasonable legal notices or attributions, prohibiting misrepresentation of origin, requiring modified versions to be marked, limiting publicity use of licensors' names, declining trademark rights, or requiring indemnification in certain circumstances.
+
+All other non-permissive additional terms are “further restrictions” under section 10. If the Program contains a notice governed by this License and a further restriction, you may remove that restriction. If a license document permits relicensing under this License, you may add material under it provided the restriction does not survive relicensing.
+
+If you add terms under this section, place a statement of the additional terms in relevant source files or indicate where to find them.
+
+8. Termination.
+
+You may not propagate or modify a covered work except as expressly provided. Any attempt otherwise is void and automatically terminates your rights under this License. If you cease all violation, your license is reinstated provisionally unless and until the copyright holder explicitly terminates it, and permanently if the holder fails to notify you within 60 days after cessation. It is also reinstated permanently if the holder notifies you, this is the first notice you have received from that holder, and you cure the violation within 30 days. Termination does not terminate licenses of parties who received copies or rights from you. If your rights are terminated and not reinstated, you do not qualify to receive new licenses under section 10.
+
+9. Acceptance Not Required for Having Copies.
+
+You are not required to accept this License to receive or run a copy. However, nothing other than this License grants permission to propagate or modify a covered work. By modifying or propagating it, you indicate acceptance of this License.
+
+10. Automatic Licensing of Downstream Recipients.
+
+Each time you convey a covered work, the recipient automatically receives a license from the original licensors to run, modify and propagate it, subject to this License. You are not responsible for enforcing compliance by third parties.
+
+An “entity transaction” transfers control of an organization or substantially all its assets, subdivides an organization, or merges organizations. Recipients in such a transaction receive the licenses and source rights their predecessor had.
+
+You may not impose further restrictions on rights granted under this License, including license fees or patent litigation alleging infringement by permitted use.
+
+11. Patents.
+
+A “contributor” is a copyright holder who authorizes use under this License. Each contributor grants a non-exclusive, worldwide, royalty-free patent license under essential patent claims to make, use, sell, offer for sale, import, run, modify and propagate the contributor version.
+
+You may not convey a covered work while knowingly relying on a discriminatory patent license arrangement that restricts downstream recipients' exercise of rights under this License, subject to the exceptions and conditions in this section.
+
+Nothing in this License excludes or limits implied licenses or other defenses available under patent law.
+
+12. No Surrender of Others' Freedom.
+
+If conditions are imposed on you that contradict this License, they do not excuse you from its conditions. If you cannot satisfy this License and other pertinent obligations simultaneously, you may not convey the covered work.
+
+13. Use with the GNU Affero General Public License.
+
+You may link or combine a covered work with an AGPLv3 work into a single combined work. This License continues to apply to the GPL-covered part, while AGPL section 13 applies to the combination as specified there.
+
+14. Revised Versions of this License.
+
+The Free Software Foundation may publish revised versions of the GNU GPL. Each version has a distinguishing number. If the Program specifies GPL version 3 “or any later version”, you may choose that version or a later one. If no version is specified, you may choose any version ever published. Later versions may provide additional or different permissions.
+
+15. Disclaimer of Warranty.
+
+THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+16. Limitation of Liability.
+
+IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+17. Interpretation of Sections 15 and 16.
+
+If the disclaimer and limitation cannot be given local legal effect, reviewing courts shall apply local law that most closely approximates an absolute waiver of civil liability in connection with the Program.
+
+END OF TERMS AND CONDITIONS
+
+How to Apply These Terms to Your New Programs
+
+If you develop a new program and want it to be useful to the public, make it free software that everyone can redistribute and change under these terms.
+
+Attach the following notices to the program. It is safest to attach them to the start of each source file:
+
+    ClearStep AI — document explanation and action extraction
+    Copyright (C) 2026 ClearStep AI contributors
+
+    This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License along with this program. If not, see <https://www.gnu.org/licenses/>.
+
+Also add information on how to contact you by electronic and paper mail.
+
+If the program has terminal interaction, make it output a short notice when it starts in interactive mode. For a GUI, use an about box or legal notice.
+
+For more information on the GNU GPL, see <https://www.gnu.org/licenses/>.
