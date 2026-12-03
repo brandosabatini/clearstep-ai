@@ -1,21 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
-<title id="title">ClearStep — clarity, one step at a time</title><desc id="desc">A quiet editorial illustration of a document becoming a short, ordered checklist, in soft macaron colours.</desc>
-<rect width="1600" height="900" fill="#fbf7f0"/>
-<circle cx="1420" cy="110" r="220" fill="#f7dfd4" opacity=".55"/><circle cx="120" cy="800" r="240" fill="#dfe8d2" opacity=".65"/>
-<g fill="none" stroke="#e8ded6" stroke-width="2"><path d="M90 180H1510M90 720H1510"/></g>
-<g transform="translate(120 105)"><rect x="0" y="0" width="56" height="56" rx="18" fill="#cdbce0"/><rect x="27" y="27" width="56" height="56" rx="18" fill="#cbd9b7"/><text x="112" y="58" font-family="Inter,Arial,sans-serif" font-size="46" font-weight="650" fill="#39313d">ClearStep</text><text x="333" y="58" font-family="Inter,Arial,sans-serif" font-size="46" font-weight="650" fill="#9c83b6">AI</text></g>
-<text x="120" y="280" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="650" fill="#39313d">From “what does this mean?”</text>
-<text x="120" y="352" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="650" fill="#8d789f">to “here’s what to do next.”</text>
-<text x="124" y="420" font-family="Inter,Arial,sans-serif" font-size="24" fill="#786f77">Clear explanations. Grounded actions. Evidence you can check.</text>
-<g transform="translate(170 505)">
-<rect x="0" y="0" width="420" height="275" rx="24" fill="#fffdf9" stroke="#e9e0d9" stroke-width="3"/>
-<path d="M330 0V70H420" fill="#f2e8e2"/><path d="M330 0V70H420" fill="none" stroke="#e9e0d9" stroke-width="3"/>
-<rect x="46" y="48" width="170" height="15" rx="7" fill="#bba7cf"/><rect x="46" y="88" width="290" height="10" rx="5" fill="#e5ddd8"/><rect x="46" y="113" width="245" height="10" rx="5" fill="#e5ddd8"/>
-<rect x="46" y="160" width="328" height="68" rx="14" fill="#f2ecf6"/><circle cx="82" cy="194" r="14" fill="#bba7cf"/><path d="M75 194l6 6 11-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="112" y="185" width="210" height="9" rx="4" fill="#a18ab7"/><rect x="112" y="204" width="150" height="7" rx="3" fill="#d4c7df"/>
-</g>
-<path d="M640 640H790" stroke="#b6c99c" stroke-width="8" stroke-linecap="round"/><path d="M770 620l22 20-22 20" fill="none" stroke="#b6c99c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="translate(850 525)"><rect width="510" height="92" rx="20" fill="#edf2e7"/><circle cx="52" cy="46" r="19" fill="#a9bf8d"/><path d="M43 46l7 7 13-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="42" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="600" fill="#45443d">A clear next step</text><text x="92" y="68" font-family="Inter,Arial,sans-serif" font-size="17" fill="#77766e">with the source to verify it</text>
-<rect y="116" width="510" height="92" rx="20" fill="#f8e9e1"/><circle cx="52" cy="162" r="19" fill="#e6ad98"/><path d="M43 162l7 7 13-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="158" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="600" fill="#45443d">Dates &amp; amounts</text><text x="92" y="184" font-family="Inter,Arial,sans-serif" font-size="17" fill="#77766e">made easier to spot</text>
-<rect y="232" width="510" height="92" rx="20" fill="#eee8f4"/><circle cx="52" cy="278" r="19" fill="#bba7cf"/><path d="M43 278l7 7 13-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="92" y="274" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="600" fill="#45443d">Uncertainty stays visible</text><text x="92" y="300" font-family="Inter,Arial,sans-serif" font-size="17" fill="#77766e">no pretending to know</text></g>
-<text x="120" y="850" font-family="Inter,Arial,sans-serif" font-size="17" fill="#948b8c">A small tool for making complicated paperwork feel manageable.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" role="img" aria-labelledby="t d">
+<title id="t">ClearStep — make the next step clear</title><desc id="d">Minimal editorial illustration: a paper document becomes a short checklist and a clear route to a destination, in soft macaron colours.</desc>
+<rect width="1440" height="720" fill="#faf7f1"/>
+<circle cx="1280" cy="90" r="220" fill="#f3ded6"/><circle cx="110" cy="680" r="210" fill="#e5eadb"/>
+<g fill="none" stroke="#e9e1d9" stroke-width="2"><path d="M80 130H1360M80 630H1360"/></g>
+<g transform="translate(100 65)"><rect width="42" height="42" rx="13" fill="#cbb9d8"/><rect x="21" y="21" width="42" height="42" rx="13" fill="#cbd8b8"/><text x="88" y="39" font-family="Arial,sans-serif" font-size="33" font-weight="600" fill="#443b45">ClearStep</text><text x="255" y="39" font-family="Arial,sans-serif" font-size="33" font-weight="600" fill="#a28bb7">AI</text></g>
+<text x="100" y="245" font-family="Arial,sans-serif" font-size="53" font-weight="600" fill="#443b45">Make the next step</text><text x="100" y="310" font-family="Arial,sans-serif" font-size="53" font-weight="600" fill="#927da4">the easy part.</text>
+<text x="104" y="365" font-family="Arial,sans-serif" font-size="22" fill="#817780">Clear explanations. Grounded actions. Evidence you can check.</text>
+<!-- document -->
+<g transform="translate(170 420)"><rect width="260" height="165" rx="15" fill="#fffdf9" stroke="#e5ddd6" stroke-width="2"/><path d="M215 0v42h45" fill="#f2e8e1"/><path d="M215 0v42h45" fill="none" stroke="#e5ddd6" stroke-width="2"/><rect x="28" y="28" width="112" height="9" rx="4" fill="#bba8cd"/><rect x="28" y="56" width="190" height="6" rx="3" fill="#ded6d1"/><rect x="28" y="74" width="165" height="6" rx="3" fill="#ded6d1"/><rect x="28" y="103" width="204" height="39" rx="9" fill="#f0eaf4"/><circle cx="49" cy="122" r="9" fill="#bba8cd"/><path d="M45 122l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><rect x="68" y="117" width="125" height="6" rx="3" fill="#a28bb7"/></g>
+<!-- route -->
+<path d="M470 505 C560 505 570 440 650 440 S755 515 820 470 S920 410 1000 410" fill="none" stroke="#b7c99e" stroke-width="9" stroke-linecap="round"/>
+<circle cx="560" cy="470" r="13" fill="#e8b39f"/><circle cx="740" cy="480" r="13" fill="#b9a7ce"/>
+<!-- destination -->
+<g transform="translate(1030 315)"><path d="M0 180Q90 100 180 180" fill="#dbe4ce"/><path d="M90 40v110" stroke="#5b515c" stroke-width="5" stroke-linecap="round"/><path d="M92 42q45 0 68 18-23 23-68 20z" fill="#e9c879"/><circle cx="90" cy="155" r="8" fill="#9fb485"/></g>
+<g transform="translate(1120 470)"><rect width="210" height="74" rx="16" fill="#f0eaf4"/><circle cx="35" cy="37" r="12" fill="#b9a7ce"/><path d="M29 37l5 5 9-11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><text x="60" y="33" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#514852">A clear next step</text><text x="60" y="54" font-family="Arial,sans-serif" font-size="12" fill="#817780">with evidence to verify</text></g>
+<text x="100" y="675" font-family="Arial,sans-serif" font-size="15" fill="#9b9290">A calmer way to make sense of complicated paperwork.</text>
 </svg>
